@@ -1,0 +1,5054 @@
+{
+  "rom_path": "../../work/futebol_brasileiro_96_working.sfc",
+  "bank": "$80",
+  "tables": [
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:804E",
+      "target_bank": "$80",
+      "target_addr": "$8640"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:805A",
+      "target_bank": "$80",
+      "target_addr": "$9FEE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:805E",
+      "target_bank": "$80",
+      "target_addr": "$B42D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8062",
+      "target_bank": "$80",
+      "target_addr": "$83DD"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8066",
+      "target_bank": "$80",
+      "target_addr": "$C33A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:806D",
+      "target_bank": "$80",
+      "target_addr": "$B527"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8082",
+      "target_bank": "$80",
+      "target_addr": "$BEEC"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8086",
+      "target_bank": "$80",
+      "target_addr": "$9D68"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:809B",
+      "target_bank": "$80",
+      "target_addr": "$9D77"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:809F",
+      "target_bank": "$85",
+      "target_addr": "$A3B1"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:80A3",
+      "target_bank": "$85",
+      "target_addr": "$A3FB"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:80AE",
+      "target_bank": "$80",
+      "target_addr": "$BF2C"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:80B2",
+      "target_bank": "$80",
+      "target_addr": "$82E0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:80B6",
+      "target_bank": "$80",
+      "target_addr": "$8640"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:80BA",
+      "target_bank": "$80",
+      "target_addr": "$878A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:80CF",
+      "target_bank": "$80",
+      "target_addr": "$8217"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8124",
+      "target_bank": "$80",
+      "target_addr": "$C14F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8154",
+      "target_bank": "$80",
+      "target_addr": "$8D5E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8158",
+      "target_bank": "$80",
+      "target_addr": "$8EB3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:815F",
+      "target_bank": "$A4",
+      "target_addr": "$B741"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8166",
+      "target_bank": "$80",
+      "target_addr": "$8604"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8170",
+      "target_bank": "$80",
+      "target_addr": "$BE95"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8174",
+      "target_bank": "$80",
+      "target_addr": "$C14F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8178",
+      "target_bank": "$80",
+      "target_addr": "$844C"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:817F",
+      "target_bank": "$80",
+      "target_addr": "$957B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8183",
+      "target_bank": "$80",
+      "target_addr": "$A3B1"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8187",
+      "target_bank": "$80",
+      "target_addr": "$8F04"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:818B",
+      "target_bank": "$80",
+      "target_addr": "$B4FA"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:818F",
+      "target_bank": "$A4",
+      "target_addr": "$B7F3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8196",
+      "target_bank": "$80",
+      "target_addr": "$BEBA"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:81C7",
+      "target_bank": "$43",
+      "target_addr": "$008D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8355",
+      "target_bank": "$80",
+      "target_addr": "$B527"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:837B",
+      "target_bank": "$22",
+      "target_addr": "$9C21"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:837E",
+      "target_bank": "$FF",
+      "target_addr": "$A921"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8383",
+      "target_bank": "$7F",
+      "target_addr": "$A921"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8388",
+      "target_bank": "$FF",
+      "target_addr": "$A921"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:838D",
+      "target_bank": "$7F",
+      "target_addr": "$A921"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8392",
+      "target_bank": "$FF",
+      "target_addr": "$A921"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8397",
+      "target_bank": "$7F",
+      "target_addr": "$A921"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:839C",
+      "target_bank": "$09",
+      "target_addr": "$9C21"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:83B6",
+      "target_bank": "$8A",
+      "target_addr": "$0085"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:83F3",
+      "target_bank": "$80",
+      "target_addr": "$B527"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:83FD",
+      "target_bank": "$22",
+      "target_addr": "$9C21"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8400",
+      "target_bank": "$6B",
+      "target_addr": "$A921"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8405",
+      "target_bank": "$6D",
+      "target_addr": "$A921"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:840A",
+      "target_bank": "$B5",
+      "target_addr": "$A921"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:840F",
+      "target_bank": "$7E",
+      "target_addr": "$A921"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8414",
+      "target_bank": "$BD",
+      "target_addr": "$A921"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:8417",
+      "table_ptr": "$228D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8419",
+      "target_bank": "$7F",
+      "target_addr": "$A921"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:841E",
+      "target_bank": "$80",
+      "target_addr": "$A921"
+    },
+    {
+      "type": "JMP_table",
+      "referrer": "$80:8463",
+      "table_ptr": "$8084",
+      "entries": [
+        "$8084 -> $80BE",
+        "$8086 -> $6822",
+        "$8088 -> $809D",
+        "$808A -> $1790",
+        "$808C -> $00A9",
+        "$808E -> $8F00",
+        "$8090 -> $D854",
+        "$8092 -> $8F7E",
+        "$8094 -> $D856",
+        "$8096 -> $8F7E",
+        "$8098 -> $D858",
+        "$809A -> $227E",
+        "$809C -> $9D77",
+        "$809E -> $2280",
+        "$80A0 -> $A3B1",
+        "$80A2 -> $2285",
+        "$80A4 -> $A3FB",
+        "$80A6 -> $AD85",
+        "$80A8 -> $1F82",
+        "$80AA -> $8D4A"
+      ]
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8484",
+      "target_bank": "$80",
+      "target_addr": "$8A2B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:848C",
+      "target_bank": "$80",
+      "target_addr": "$8738"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8493",
+      "target_bank": "$80",
+      "target_addr": "$A0A8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:84B5",
+      "target_bank": "$80",
+      "target_addr": "$F4FA"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:84C2",
+      "target_bank": "$80",
+      "target_addr": "$F50D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:84D3",
+      "target_bank": "$8B",
+      "target_addr": "$D176"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:84DF",
+      "target_bank": "$A4",
+      "target_addr": "$B3D3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:84E3",
+      "target_bank": "$80",
+      "target_addr": "$B3DA"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:84E7",
+      "target_bank": "$80",
+      "target_addr": "$9F13"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:84F3",
+      "target_bank": "$A4",
+      "target_addr": "$B3E3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:84F7",
+      "target_bank": "$80",
+      "target_addr": "$B00F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:84FB",
+      "target_bank": "$86",
+      "target_addr": "$DD25"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:84FF",
+      "target_bank": "$86",
+      "target_addr": "$D222"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8500",
+      "target_bank": "$A9",
+      "target_addr": "$86D2"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8506",
+      "target_bank": "$80",
+      "target_addr": "$B2F8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8510",
+      "target_bank": "$80",
+      "target_addr": "$AF02"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:851D",
+      "target_bank": "$80",
+      "target_addr": "$8805"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8521",
+      "target_bank": "$80",
+      "target_addr": "$87A1"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8525",
+      "target_bank": "$86",
+      "target_addr": "$D464"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8529",
+      "target_bank": "$80",
+      "target_addr": "$85F5"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8560",
+      "target_bank": "$A4",
+      "target_addr": "$B48E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:857F",
+      "target_bank": "$80",
+      "target_addr": "$AF06"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8587",
+      "target_bank": "$80",
+      "target_addr": "$85CE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8590",
+      "target_bank": "$83",
+      "target_addr": "$E056"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8596",
+      "target_bank": "$83",
+      "target_addr": "$E0BB"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:85BC",
+      "target_bank": "$80",
+      "target_addr": "$8EAE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:85C0",
+      "target_bank": "$80",
+      "target_addr": "$8A5B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:85CF",
+      "target_bank": "$80",
+      "target_addr": "$8EAE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:85D3",
+      "target_bank": "$80",
+      "target_addr": "$8A5B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:85EE",
+      "target_bank": "$80",
+      "target_addr": "$85F5"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:85F7",
+      "target_bank": "$80",
+      "target_addr": "$82E0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:85FB",
+      "target_bank": "$80",
+      "target_addr": "$8853"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:85FF",
+      "target_bank": "$80",
+      "target_addr": "$8217"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8640",
+      "target_bank": "$80",
+      "target_addr": "$8A2B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8681",
+      "target_bank": "$A0",
+      "target_addr": "$0B84"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8738",
+      "target_bank": "$80",
+      "target_addr": "$8757"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:873C",
+      "target_bank": "$80",
+      "target_addr": "$8785"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8785",
+      "target_bank": "$80",
+      "target_addr": "$B459"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:89C3",
+      "table_ptr": "$A200"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8BF5",
+      "target_bank": "$80",
+      "target_addr": "$8BFB"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8C11",
+      "target_bank": "$80",
+      "target_addr": "$8C2A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8D11",
+      "target_bank": "$80",
+      "target_addr": "$8AD8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:8D22",
+      "target_bank": "$80",
+      "target_addr": "$8AD8"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:8F49",
+      "table_ptr": "$81C8"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:8FF8",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9002",
+      "table_ptr": "$0001"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9116",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9130",
+      "table_ptr": "$0001"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:914E",
+      "table_ptr": "$0003"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9152",
+      "table_ptr": "$0004"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9178",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9180",
+      "table_ptr": "$0004"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9197",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:91B1",
+      "table_ptr": "$0001"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:91CF",
+      "table_ptr": "$0003"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:91D3",
+      "table_ptr": "$0004"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:91F7",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9211",
+      "table_ptr": "$0001"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9233",
+      "table_ptr": "$0003"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9237",
+      "table_ptr": "$0004"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:925D",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9265",
+      "table_ptr": "$0004"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:927C",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9296",
+      "table_ptr": "$0001"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:92B8",
+      "table_ptr": "$0003"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:92BC",
+      "table_ptr": "$0004"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9663",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:967D",
+      "table_ptr": "$0001"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:969B",
+      "table_ptr": "$0003"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:96A2",
+      "table_ptr": "$0004"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:96DE",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:96E6",
+      "table_ptr": "$0004"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:96FE",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9718",
+      "table_ptr": "$0001"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9736",
+      "table_ptr": "$0003"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:973D",
+      "table_ptr": "$0004"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9777",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9791",
+      "table_ptr": "$0001"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:97B3",
+      "table_ptr": "$0003"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:97BA",
+      "table_ptr": "$0004"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:97F6",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:97FE",
+      "table_ptr": "$0004"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9816",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9830",
+      "table_ptr": "$0001"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9852",
+      "table_ptr": "$0003"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9859",
+      "table_ptr": "$0004"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9DA5",
+      "target_bank": "$80",
+      "target_addr": "$8DE8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9DD7",
+      "target_bank": "$80",
+      "target_addr": "$8E22"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9DD8",
+      "target_bank": "$A5",
+      "target_addr": "$808E"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:9DE5",
+      "table_ptr": "$FAAB"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9E1E",
+      "target_bank": "$80",
+      "target_addr": "$9E77"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9E43",
+      "target_bank": "$1E",
+      "target_addr": "$488C"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9E54",
+      "target_bank": "$80",
+      "target_addr": "$9EF3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9E5E",
+      "target_bank": "$80",
+      "target_addr": "$9EF3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9EA4",
+      "target_bank": "$80",
+      "target_addr": "$8DE8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9ECB",
+      "target_bank": "$80",
+      "target_addr": "$8E22"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9ECC",
+      "target_bank": "$60",
+      "target_addr": "$808E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9EEE",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9EFC",
+      "target_bank": "$80",
+      "target_addr": "$8DE3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F0A",
+      "target_bank": "$80",
+      "target_addr": "$8E22"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F0B",
+      "target_bank": "$EE",
+      "target_addr": "$808E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F13",
+      "target_bank": "$80",
+      "target_addr": "$82E0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F17",
+      "target_bank": "$80",
+      "target_addr": "$87A1"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F1B",
+      "target_bank": "$80",
+      "target_addr": "$9F5D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F23",
+      "target_bank": "$80",
+      "target_addr": "$82E0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F27",
+      "target_bank": "$80",
+      "target_addr": "$87A1"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F2B",
+      "target_bank": "$80",
+      "target_addr": "$9F43"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F33",
+      "target_bank": "$80",
+      "target_addr": "$82E0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F37",
+      "target_bank": "$80",
+      "target_addr": "$87A1"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F3B",
+      "target_bank": "$80",
+      "target_addr": "$9F50"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F43",
+      "target_bank": "$80",
+      "target_addr": "$9F6A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F47",
+      "target_bank": "$80",
+      "target_addr": "$9F77"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F4B",
+      "target_bank": "$80",
+      "target_addr": "$9F91"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F50",
+      "target_bank": "$80",
+      "target_addr": "$9F6A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F54",
+      "target_bank": "$80",
+      "target_addr": "$9F77"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F58",
+      "target_bank": "$80",
+      "target_addr": "$9F9E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F5D",
+      "target_bank": "$80",
+      "target_addr": "$9F6A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F61",
+      "target_bank": "$80",
+      "target_addr": "$9F77"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F65",
+      "target_bank": "$80",
+      "target_addr": "$9F84"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F72",
+      "target_bank": "$80",
+      "target_addr": "$9FEE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F7F",
+      "target_bank": "$80",
+      "target_addr": "$9FEE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F8C",
+      "target_bank": "$80",
+      "target_addr": "$9FE9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9F99",
+      "target_bank": "$80",
+      "target_addr": "$9FEE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9FA6",
+      "target_bank": "$80",
+      "target_addr": "$9FEE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9FB3",
+      "target_bank": "$80",
+      "target_addr": "$9FEE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9FC0",
+      "target_bank": "$80",
+      "target_addr": "$9FEE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9FCD",
+      "target_bank": "$80",
+      "target_addr": "$9FEE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:9FDA",
+      "target_bank": "$80",
+      "target_addr": "$9FEE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A010",
+      "target_bank": "$80",
+      "target_addr": "$8DE8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A017",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A01F",
+      "target_bank": "$85",
+      "target_addr": "$808E"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:A04A",
+      "table_ptr": "$0002"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A062",
+      "target_bank": "$80",
+      "target_addr": "$8DEB"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:A06A",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A08B",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:A091",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A09B",
+      "target_bank": "$80",
+      "target_addr": "$8E22"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A09C",
+      "target_bank": "$80",
+      "target_addr": "$808E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A0A3",
+      "target_bank": "$80",
+      "target_addr": "$8E22"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A0A4",
+      "target_bank": "$6B",
+      "target_addr": "$808E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A0DF",
+      "target_bank": "$80",
+      "target_addr": "$8305"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A0E3",
+      "target_bank": "$80",
+      "target_addr": "$82E0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A0E7",
+      "target_bank": "$80",
+      "target_addr": "$B3DA"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A0EB",
+      "target_bank": "$80",
+      "target_addr": "$9F13"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A108",
+      "target_bank": "$80",
+      "target_addr": "$8A5B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A10C",
+      "target_bank": "$80",
+      "target_addr": "$8AA0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A110",
+      "target_bank": "$80",
+      "target_addr": "$82E0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A117",
+      "target_bank": "$21",
+      "target_addr": "$0B8D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A11D",
+      "target_bank": "$80",
+      "target_addr": "$82F2"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A12A",
+      "target_bank": "$80",
+      "target_addr": "$B527"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A131",
+      "target_bank": "$80",
+      "target_addr": "$A31D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A135",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A163",
+      "target_bank": "$80",
+      "target_addr": "$A031"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A1CF",
+      "target_bank": "$80",
+      "target_addr": "$A31D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A1D6",
+      "target_bank": "$80",
+      "target_addr": "$C048"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A1EB",
+      "target_bank": "$80",
+      "target_addr": "$A31D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A255",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A28F",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A297",
+      "target_bank": "$80",
+      "target_addr": "$A2D9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A2A6",
+      "target_bank": "$80",
+      "target_addr": "$A2D9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A2BE",
+      "target_bank": "$80",
+      "target_addr": "$A2D9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A2C5",
+      "target_bank": "$80",
+      "target_addr": "$A2D9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A2CC",
+      "target_bank": "$80",
+      "target_addr": "$A2D9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A2D3",
+      "target_bank": "$80",
+      "target_addr": "$A2D9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A32A",
+      "target_bank": "$11",
+      "target_addr": "$C0A2"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A34D",
+      "target_bank": "$80",
+      "target_addr": "$A2D9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A38B",
+      "target_bank": "$80",
+      "target_addr": "$A2D9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A4CF",
+      "target_bank": "$80",
+      "target_addr": "$A4D4"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A4D8",
+      "target_bank": "$80",
+      "target_addr": "$A4DF"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:A4EC",
+      "table_ptr": "$0002"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:A4F3",
+      "table_ptr": "$9176"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A520",
+      "target_bank": "$80",
+      "target_addr": "$A529"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A524",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A54B",
+      "target_bank": "$80",
+      "target_addr": "$A4E5"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A559",
+      "target_bank": "$80",
+      "target_addr": "$A4E5"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A573",
+      "target_bank": "$80",
+      "target_addr": "$A578"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A57F",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A5C4",
+      "target_bank": "$80",
+      "target_addr": "$8A2E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A5E2",
+      "target_bank": "$80",
+      "target_addr": "$A5E7"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A5F3",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:A62F",
+      "table_ptr": "$0002"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:A636",
+      "table_ptr": "$9176"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A682",
+      "target_bank": "$80",
+      "target_addr": "$8A2E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A6B7",
+      "target_bank": "$80",
+      "target_addr": "$A6BC"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A6C3",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A717",
+      "target_bank": "$80",
+      "target_addr": "$8A2E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A754",
+      "target_bank": "$80",
+      "target_addr": "$A759"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A765",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:A7A1",
+      "table_ptr": "$0002"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:A7A8",
+      "table_ptr": "$9176"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A7E3",
+      "target_bank": "$80",
+      "target_addr": "$8A2E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A812",
+      "target_bank": "$80",
+      "target_addr": "$A817"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A81E",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:A84E",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A862",
+      "target_bank": "$80",
+      "target_addr": "$A867"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A87A",
+      "target_bank": "$80",
+      "target_addr": "$A87F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:A8FB",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:A9A3",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:AA59",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AA80",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AAA5",
+      "target_bank": "$80",
+      "target_addr": "$A351"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AABE",
+      "target_bank": "$80",
+      "target_addr": "$A351"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AACB",
+      "target_bank": "$80",
+      "target_addr": "$A2EA"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AAFB",
+      "target_bank": "$80",
+      "target_addr": "$A2FD"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:AB91",
+      "table_ptr": "$2E00"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:ABA6",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:AC36",
+      "table_ptr": "$2C00"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AC5F",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:ACDA",
+      "table_ptr": "$2C00"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:ACEF",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:AD7C",
+      "table_ptr": "$2E00"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:AD92",
+      "table_ptr": "$2C00"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:ADA7",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:AE60",
+      "table_ptr": "$2C00"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:AE74",
+      "table_ptr": "$1022"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AE75",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AEE3",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AEEB",
+      "target_bank": "$80",
+      "target_addr": "$A310"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AF02",
+      "target_bank": "$A4",
+      "target_addr": "$B481"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AF06",
+      "target_bank": "$80",
+      "target_addr": "$B306"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AF0E",
+      "target_bank": "$80",
+      "target_addr": "$B372"
+    },
+    {
+      "type": "JMP_table",
+      "referrer": "$80:AF30",
+      "table_ptr": "$A4B0",
+      "entries": [
+        "$A4B0 -> $AC8F",
+        "$A4B2 -> $AD31",
+        "$A4B4 -> $AEC9",
+        "$A4B6 -> $AEE2",
+        "$A4B8 -> $AEF0",
+        "$A4BA -> $AEEA",
+        "$A4BC -> $AAFA",
+        "$A4BE -> $AB02",
+        "$A4C0 -> $AA45",
+        "$A4C2 -> $AEFB",
+        "$A4C4 -> $AA40",
+        "$A4C6 -> $A947",
+        "$A4C8 -> $A913",
+        "$A4CA -> $A91E",
+        "$A4CC -> $A932",
+        "$A4CE -> $22AA",
+        "$A4D0 -> $A4D4",
+        "$A4D2 -> $6080",
+        "$A4D4 -> $04B4",
+        "$A4D6 -> $06B5"
+      ]
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:AF46",
+      "table_ptr": "$B4B2"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AF60",
+      "target_bank": "$80",
+      "target_addr": "$B3DA"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AF64",
+      "target_bank": "$80",
+      "target_addr": "$9F13"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AF97",
+      "target_bank": "$8B",
+      "target_addr": "$DA6A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AFA1",
+      "target_bank": "$A4",
+      "target_addr": "$D991"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AFAE",
+      "target_bank": "$80",
+      "target_addr": "$8A5E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AFB5",
+      "target_bank": "$80",
+      "target_addr": "$8AA3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AFC2",
+      "target_bank": "$80",
+      "target_addr": "$B527"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AFC9",
+      "target_bank": "$80",
+      "target_addr": "$B527"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AFCD",
+      "target_bank": "$A4",
+      "target_addr": "$D652"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AFD1",
+      "target_bank": "$8B",
+      "target_addr": "$8CA4"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AFD5",
+      "target_bank": "$86",
+      "target_addr": "$D464"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AFDF",
+      "target_bank": "$8B",
+      "target_addr": "$8CDE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AFE3",
+      "target_bank": "$A4",
+      "target_addr": "$8FEB"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AFE7",
+      "target_bank": "$8B",
+      "target_addr": "$B064"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AFEB",
+      "target_bank": "$8B",
+      "target_addr": "$8CCE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AFF5",
+      "target_bank": "$80",
+      "target_addr": "$B527"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:AFFC",
+      "target_bank": "$80",
+      "target_addr": "$B527"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B000",
+      "target_bank": "$8B",
+      "target_addr": "$8000"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B004",
+      "target_bank": "$A4",
+      "target_addr": "$D685"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B00B",
+      "target_bank": "$80",
+      "target_addr": "$B2E8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B00F",
+      "target_bank": "$80",
+      "target_addr": "$BEEC"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B016",
+      "target_bank": "$80",
+      "target_addr": "$BF76"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B01B",
+      "target_bank": "$8B",
+      "target_addr": "$8BCD"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B022",
+      "target_bank": "$8B",
+      "target_addr": "$80A1"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B026",
+      "target_bank": "$8B",
+      "target_addr": "$8CEC"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B02A",
+      "target_bank": "$80",
+      "target_addr": "$82E0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B037",
+      "target_bank": "$80",
+      "target_addr": "$82F2"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B03E",
+      "target_bank": "$A4",
+      "target_addr": "$9A68"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B042",
+      "target_bank": "$80",
+      "target_addr": "$CA7B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B046",
+      "target_bank": "$A4",
+      "target_addr": "$B921"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B052",
+      "target_bank": "$A4",
+      "target_addr": "$95A9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B056",
+      "target_bank": "$80",
+      "target_addr": "$CC59"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B05A",
+      "target_bank": "$A4",
+      "target_addr": "$9243"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B05E",
+      "target_bank": "$A4",
+      "target_addr": "$8F1F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B065",
+      "target_bank": "$A4",
+      "target_addr": "$DA8E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B06C",
+      "target_bank": "$8B",
+      "target_addr": "$A966"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B070",
+      "target_bank": "$80",
+      "target_addr": "$87A1"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B074",
+      "target_bank": "$A4",
+      "target_addr": "$99C7"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B078",
+      "target_bank": "$A4",
+      "target_addr": "$99F5"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B07C",
+      "target_bank": "$83",
+      "target_addr": "$86F4"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B080",
+      "target_bank": "$A4",
+      "target_addr": "$D7B7"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B084",
+      "target_bank": "$A4",
+      "target_addr": "$9A7A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B09D",
+      "target_bank": "$A4",
+      "target_addr": "$9130"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B0A4",
+      "target_bank": "$8B",
+      "target_addr": "$B06C"
+    },
+    {
+      "type": "JMP_table",
+      "referrer": "$80:B0A5",
+      "table_ptr": "$8BB0",
+      "entries": [
+        "$8BB0 -> $0085",
+        "$8BB2 -> $20C2",
+        "$8BB4 -> $00A5",
+        "$8BB6 -> $02A4",
+        "$8BB8 -> $C26B",
+        "$8BBA -> $C220",
+        "$8BBC -> $A510",
+        "$8BBE -> $3800",
+        "$8BC0 -> $02E5",
+        "$8BC2 -> $0885",
+        "$8BC4 -> $00A9",
+        "$8BC6 -> $E900",
+        "$8BC8 -> $0000",
+        "$8BCA -> $0A85",
+        "$8BCC -> $0C85",
+        "$8BCE -> $F098",
+        "$8BD0 -> $3014",
+        "$8BD2 -> $0609",
+        "$8BD4 -> $2608",
+        "$8BD6 -> $880A"
+      ]
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B0A8",
+      "target_bank": "$A4",
+      "target_addr": "$9038"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B0AC",
+      "target_bank": "$83",
+      "target_addr": "$A97E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B0B0",
+      "target_bank": "$A4",
+      "target_addr": "$8E8C"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B0B4",
+      "target_bank": "$A4",
+      "target_addr": "$9AC6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B0C5",
+      "target_bank": "$80",
+      "target_addr": "$B2E2"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B0CC",
+      "target_bank": "$A4",
+      "target_addr": "$93A3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B0EB",
+      "target_bank": "$86",
+      "target_addr": "$D222"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B0EC",
+      "target_bank": "$22",
+      "target_addr": "$86D2"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B0EF",
+      "target_bank": "$A4",
+      "target_addr": "$B97F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B0F6",
+      "target_bank": "$80",
+      "target_addr": "$B2F8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B109",
+      "target_bank": "$80",
+      "target_addr": "$A2A3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B127",
+      "target_bank": "$80",
+      "target_addr": "$C035"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B12B",
+      "target_bank": "$A4",
+      "target_addr": "$8860"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B132",
+      "target_bank": "$80",
+      "target_addr": "$B2F8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B13C",
+      "target_bank": "$80",
+      "target_addr": "$B3DE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B15B",
+      "target_bank": "$80",
+      "target_addr": "$A2A3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B16F",
+      "target_bank": "$8B",
+      "target_addr": "$A966"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B17D",
+      "target_bank": "$A4",
+      "target_addr": "$DB90"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B185",
+      "target_bank": "$83",
+      "target_addr": "$D4B6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B1AE",
+      "target_bank": "$80",
+      "target_addr": "$A294"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B1B2",
+      "target_bank": "$80",
+      "target_addr": "$B2F5"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B1D3",
+      "target_bank": "$80",
+      "target_addr": "$BF05"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B1E5",
+      "target_bank": "$80",
+      "target_addr": "$BF05"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B1ED",
+      "target_bank": "$A4",
+      "target_addr": "$A2C0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B1F1",
+      "target_bank": "$84",
+      "target_addr": "$8000"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B1F5",
+      "target_bank": "$83",
+      "target_addr": "$8737"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B1F9",
+      "target_bank": "$86",
+      "target_addr": "$D250"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B1FD",
+      "target_bank": "$86",
+      "target_addr": "$D4B9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B201",
+      "target_bank": "$8B",
+      "target_addr": "$8051"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B205",
+      "target_bank": "$A4",
+      "target_addr": "$9AC6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B209",
+      "target_bank": "$A4",
+      "target_addr": "$9A7A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B20D",
+      "target_bank": "$A4",
+      "target_addr": "$9B1F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B211",
+      "target_bank": "$A4",
+      "target_addr": "$9456"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B215",
+      "target_bank": "$A4",
+      "target_addr": "$9281"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B219",
+      "target_bank": "$83",
+      "target_addr": "$AA4C"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B21D",
+      "target_bank": "$8B",
+      "target_addr": "$B0FB"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B221",
+      "target_bank": "$80",
+      "target_addr": "$CAF6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B225",
+      "target_bank": "$A4",
+      "target_addr": "$B92E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B229",
+      "target_bank": "$83",
+      "target_addr": "$D50D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B22D",
+      "target_bank": "$A4",
+      "target_addr": "$90C0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B231",
+      "target_bank": "$83",
+      "target_addr": "$CFBD"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B232",
+      "table_ptr": "$83CF"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B235",
+      "target_bank": "$98",
+      "target_addr": "$FB34"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B239",
+      "target_bank": "$83",
+      "target_addr": "$D664"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B23D",
+      "target_bank": "$83",
+      "target_addr": "$D5DB"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B241",
+      "target_bank": "$8B",
+      "target_addr": "$AA1B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B24B",
+      "target_bank": "$8C",
+      "target_addr": "$A998"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B24F",
+      "target_bank": "$A4",
+      "target_addr": "$A2C0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B253",
+      "target_bank": "$84",
+      "target_addr": "$8000"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B257",
+      "target_bank": "$83",
+      "target_addr": "$8737"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B25B",
+      "target_bank": "$8C",
+      "target_addr": "$AB12"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B25F",
+      "target_bank": "$8B",
+      "target_addr": "$8051"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B263",
+      "target_bank": "$A4",
+      "target_addr": "$9AC6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B267",
+      "target_bank": "$A4",
+      "target_addr": "$9A7A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B26B",
+      "target_bank": "$A4",
+      "target_addr": "$9B1F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B26F",
+      "target_bank": "$80",
+      "target_addr": "$CA8E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B273",
+      "target_bank": "$83",
+      "target_addr": "$AA4C"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B277",
+      "target_bank": "$A4",
+      "target_addr": "$8898"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B27B",
+      "target_bank": "$83",
+      "target_addr": "$D508"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B27F",
+      "target_bank": "$A4",
+      "target_addr": "$90C0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B283",
+      "target_bank": "$83",
+      "target_addr": "$CFBD"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B284",
+      "table_ptr": "$83CF"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B287",
+      "target_bank": "$98",
+      "target_addr": "$FB34"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B2A2",
+      "target_bank": "$83",
+      "target_addr": "$AFE0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B2A6",
+      "target_bank": "$86",
+      "target_addr": "$D4B9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B2AA",
+      "target_bank": "$80",
+      "target_addr": "$C641"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B2AF",
+      "target_bank": "$8B",
+      "target_addr": "$8DED"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B2B4",
+      "target_bank": "$8B",
+      "target_addr": "$A2F2"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B2B8",
+      "target_bank": "$86",
+      "target_addr": "$D4B9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B2BD",
+      "target_bank": "$A4",
+      "target_addr": "$A8B5"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B2C2",
+      "target_bank": "$8B",
+      "target_addr": "$AB42"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B2C6",
+      "target_bank": "$86",
+      "target_addr": "$D4B9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B2CB",
+      "target_bank": "$8B",
+      "target_addr": "$B032"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B2D5",
+      "target_bank": "$8A",
+      "target_addr": "$B989"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B2F0",
+      "target_bank": "$80",
+      "target_addr": "$BF05"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B32B",
+      "target_bank": "$80",
+      "target_addr": "$BF05"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B337",
+      "target_bank": "$A4",
+      "target_addr": "$A696"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B33B",
+      "target_bank": "$8B",
+      "target_addr": "$A96F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B360",
+      "target_bank": "$80",
+      "target_addr": "$BF05"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B36D",
+      "target_bank": "$A4",
+      "target_addr": "$A64A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B37A",
+      "target_bank": "$A4",
+      "target_addr": "$BFC6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B37F",
+      "target_bank": "$00",
+      "target_addr": "$8900"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B39C",
+      "target_bank": "$A4",
+      "target_addr": "$A70A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B3A1",
+      "target_bank": "$80",
+      "target_addr": "$B35B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B3AA",
+      "target_bank": "$A4",
+      "target_addr": "$A60F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B3B1",
+      "target_bank": "$80",
+      "target_addr": "$B2F8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B3D0",
+      "target_bank": "$83",
+      "target_addr": "$F4BD"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B3D1",
+      "table_ptr": "$83F4"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B3D5",
+      "target_bank": "$83",
+      "target_addr": "$F6C4"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B3DA",
+      "target_bank": "$80",
+      "target_addr": "$BEEC"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B3EA",
+      "target_bank": "$80",
+      "target_addr": "$BF05"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B3EF",
+      "target_bank": "$A4",
+      "target_addr": "$D405"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B416",
+      "target_bank": "$80",
+      "target_addr": "$B2F8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B48B",
+      "target_bank": "$80",
+      "target_addr": "$B527"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B577",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B590",
+      "table_ptr": "$0001"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B5BB",
+      "target_bank": "$80",
+      "target_addr": "$BBA6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B5BF",
+      "target_bank": "$80",
+      "target_addr": "$B7B7"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B614",
+      "target_bank": "$80",
+      "target_addr": "$BBA6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B618",
+      "target_bank": "$80",
+      "target_addr": "$B7B7"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B633",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B638",
+      "table_ptr": "$0001"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B651",
+      "table_ptr": "$0001"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B678",
+      "target_bank": "$80",
+      "target_addr": "$BBA6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B67C",
+      "target_bank": "$80",
+      "target_addr": "$B969"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B68A",
+      "target_bank": "$A6",
+      "target_addr": "$0264"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B6D2",
+      "target_bank": "$80",
+      "target_addr": "$BBA6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B6D6",
+      "target_bank": "$80",
+      "target_addr": "$B969"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B709",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B70E",
+      "table_ptr": "$0001"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B742",
+      "target_bank": "$80",
+      "target_addr": "$BBA6"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B766",
+      "table_ptr": "$0002"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B772",
+      "table_ptr": "$0002"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B780",
+      "table_ptr": "$0002"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B7A3",
+      "target_bank": "$A9",
+      "target_addr": "$11A6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B8BF",
+      "target_bank": "$80",
+      "target_addr": "$82E0"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B8CC",
+      "table_ptr": "$B95D"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B8D2",
+      "table_ptr": "$B961"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B8D8",
+      "table_ptr": "$B965"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B909",
+      "target_bank": "$80",
+      "target_addr": "$82F2"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:B989",
+      "target_bank": "$00",
+      "target_addr": "$1E40"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:B9A4",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BA86",
+      "target_bank": "$38",
+      "target_addr": "$20E2"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BAE4",
+      "target_bank": "$80",
+      "target_addr": "$BBA6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BAE8",
+      "target_bank": "$80",
+      "target_addr": "$B969"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:BAF5",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BB00",
+      "target_bank": "$80",
+      "target_addr": "$947E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BB32",
+      "target_bank": "$80",
+      "target_addr": "$BBA6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BB36",
+      "target_bank": "$80",
+      "target_addr": "$B969"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BB46",
+      "target_bank": "$06",
+      "target_addr": "$A6BB"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BB59",
+      "target_bank": "$80",
+      "target_addr": "$9482"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BB60",
+      "target_bank": "$80",
+      "target_addr": "$94B7"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BBB1",
+      "target_bank": "$BB",
+      "target_addr": "$D8FC"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BBB6",
+      "target_bank": "$A4",
+      "target_addr": "$06D0"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:BBDB",
+      "table_ptr": "$BD71"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:BBDD",
+      "table_ptr": "$BD05"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:BBDF",
+      "table_ptr": "$BCDA"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:BC0F",
+      "table_ptr": "$1F29"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:BC1B",
+      "table_ptr": "$1F29"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:BC2C",
+      "table_ptr": "$4A4A"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:BC49",
+      "table_ptr": "$1F29"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:BC53",
+      "table_ptr": "$1F29"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BC92",
+      "target_bank": "$1C",
+      "target_addr": "$E660"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BCCC",
+      "target_bank": "$C2",
+      "target_addr": "$0D84"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BD03",
+      "target_bank": "$20",
+      "target_addr": "$C260"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BD28",
+      "target_bank": "$00",
+      "target_addr": "$1E40"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BD37",
+      "target_bank": "$1C",
+      "target_addr": "$E660"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BD5E",
+      "target_bank": "$00",
+      "target_addr": "$1E40"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BD6F",
+      "target_bank": "$20",
+      "target_addr": "$C260"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BDA4",
+      "target_bank": "$1C",
+      "target_addr": "$E660"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BDD9",
+      "target_bank": "$20",
+      "target_addr": "$C260"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BE1C",
+      "target_bank": "$1C",
+      "target_addr": "$E660"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BE66",
+      "target_bank": "$54",
+      "target_addr": "$A960"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BEC9",
+      "target_bank": "$80",
+      "target_addr": "$BF3A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BED3",
+      "target_bank": "$80",
+      "target_addr": "$BF05"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BED9",
+      "target_bank": "$80",
+      "target_addr": "$C048"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BEE7",
+      "target_bank": "$80",
+      "target_addr": "$BFAE"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BF4A",
+      "target_bank": "$80",
+      "target_addr": "$BEEC"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:BF84",
+      "target_bank": "$80",
+      "target_addr": "$BEEC"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C042",
+      "target_bank": "$80",
+      "target_addr": "$BF76"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C0E0",
+      "target_bank": "$80",
+      "target_addr": "$B72C"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C184",
+      "target_bank": "$80",
+      "target_addr": "$B72C"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:C270",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:C28C",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:C294",
+      "table_ptr": "$0003"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:C299",
+      "table_ptr": "$0002"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:C2DB",
+      "table_ptr": "$0000"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C2FA",
+      "target_bank": "$80",
+      "target_addr": "$B72C"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C33A",
+      "target_bank": "$80",
+      "target_addr": "$C3A4"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C34A",
+      "target_bank": "$80",
+      "target_addr": "$C44E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C4E4",
+      "target_bank": "$80",
+      "target_addr": "$C4ED"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C4F0",
+      "target_bank": "$80",
+      "target_addr": "$8AA0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C517",
+      "target_bank": "$80",
+      "target_addr": "$8AA3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C5A9",
+      "target_bank": "$80",
+      "target_addr": "$8E70"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C60A",
+      "target_bank": "$80",
+      "target_addr": "$8E70"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C709",
+      "target_bank": "$80",
+      "target_addr": "$8E8A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C79F",
+      "target_bank": "$A5",
+      "target_addr": "$C800"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C7A5",
+      "target_bank": "$A5",
+      "target_addr": "$C800"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C7AB",
+      "target_bank": "$60",
+      "target_addr": "$C800"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C93E",
+      "target_bank": "$85",
+      "target_addr": "$8885"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C94F",
+      "target_bank": "$A4",
+      "target_addr": "$8FB4"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C95A",
+      "target_bank": "$A4",
+      "target_addr": "$8FB9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:C9F6",
+      "target_bank": "$3F",
+      "target_addr": "$90BF"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CACB",
+      "target_bank": "$80",
+      "target_addr": "$CB80"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CADB",
+      "target_bank": "$80",
+      "target_addr": "$8AD8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CAF1",
+      "target_bank": "$80",
+      "target_addr": "$CC8B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CAFB",
+      "target_bank": "$80",
+      "target_addr": "$CA96"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CB3E",
+      "target_bank": "$80",
+      "target_addr": "$CB80"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CB4E",
+      "target_bank": "$80",
+      "target_addr": "$8AD8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CB64",
+      "target_bank": "$80",
+      "target_addr": "$CC8B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CB8F",
+      "target_bank": "$80",
+      "target_addr": "$CBDA"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CBA1",
+      "target_bank": "$80",
+      "target_addr": "$CBDA"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CBDA",
+      "target_bank": "$80",
+      "target_addr": "$8DE8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CBE3",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CBEA",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CBF1",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CBF8",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CBFF",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CC06",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CC0D",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CC14",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CC19",
+      "target_bank": "$DA",
+      "target_addr": "$808E"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:CC22",
+      "table_ptr": "$8000"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:CC2D",
+      "table_ptr": "$8001"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CC5C",
+      "target_bank": "$80",
+      "target_addr": "$8DE8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CC63",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CC6A",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CC6E",
+      "target_bank": "$80",
+      "target_addr": "$8E22"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CC6F",
+      "target_bank": "$A0",
+      "target_addr": "$808E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CC75",
+      "target_bank": "$80",
+      "target_addr": "$8DE8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CC7C",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CC83",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CC88",
+      "target_bank": "$AE",
+      "target_addr": "$808E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CCBD",
+      "target_bank": "$80",
+      "target_addr": "$8E37"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CCC2",
+      "target_bank": "$80",
+      "target_addr": "$8DE8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CCCF",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CCD6",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CCDD",
+      "target_bank": "$80",
+      "target_addr": "$8E22"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CCDE",
+      "target_bank": "$6B",
+      "target_addr": "$808E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CCFC",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CD03",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CD0A",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CD17",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CD23",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CD2A",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CD46",
+      "target_bank": "$80",
+      "target_addr": "$8DE8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CD4D",
+      "target_bank": "$80",
+      "target_addr": "$8E22"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CD4E",
+      "target_bank": "$6B",
+      "target_addr": "$808E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CD52",
+      "target_bank": "$80",
+      "target_addr": "$8DE8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CD5C",
+      "target_bank": "$80",
+      "target_addr": "$8E22"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CD5D",
+      "target_bank": "$6B",
+      "target_addr": "$808E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CD79",
+      "target_bank": "$80",
+      "target_addr": "$8AD8"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:CD89",
+      "table_ptr": "$00A4"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CDA0",
+      "target_bank": "$80",
+      "target_addr": "$8AD8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CDB1",
+      "target_bank": "$80",
+      "target_addr": "$CEEA"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CDCC",
+      "target_bank": "$80",
+      "target_addr": "$8AD8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CE45",
+      "target_bank": "$80",
+      "target_addr": "$CE64"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CE52",
+      "target_bank": "$A4",
+      "target_addr": "$8DED"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CE5F",
+      "target_bank": "$A4",
+      "target_addr": "$8D51"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CE81",
+      "target_bank": "$80",
+      "target_addr": "$CB8E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CF14",
+      "target_bank": "$80",
+      "target_addr": "$8DE8"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CF1E",
+      "target_bank": "$80",
+      "target_addr": "$8E17"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CF25",
+      "target_bank": "$80",
+      "target_addr": "$8E22"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CF26",
+      "target_bank": "$60",
+      "target_addr": "$808E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CF36",
+      "target_bank": "$A4",
+      "target_addr": "$9C89"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CF74",
+      "target_bank": "$A5",
+      "target_addr": "$0685"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CFE8",
+      "target_bank": "$80",
+      "target_addr": "$D8BF"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:CFEE",
+      "target_bank": "$80",
+      "target_addr": "$D8F3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D000",
+      "target_bank": "$80",
+      "target_addr": "$D878"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D006",
+      "target_bank": "$80",
+      "target_addr": "$D8F3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D031",
+      "target_bank": "$80",
+      "target_addr": "$D80F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D037",
+      "target_bank": "$80",
+      "target_addr": "$D923"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D062",
+      "target_bank": "$80",
+      "target_addr": "$D978"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D0B8",
+      "target_bank": "$80",
+      "target_addr": "$E19B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D0DC",
+      "target_bank": "$80",
+      "target_addr": "$D732"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D119",
+      "target_bank": "$80",
+      "target_addr": "$D73E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D12A",
+      "target_bank": "$80",
+      "target_addr": "$D6D9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D17C",
+      "target_bank": "$15",
+      "target_addr": "$109B"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D1F6",
+      "table_ptr": "$0030"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D208",
+      "target_bank": "$83",
+      "target_addr": "$EE7E"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D20E",
+      "table_ptr": "$007E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D211",
+      "target_bank": "$80",
+      "target_addr": "$DE35"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D23A",
+      "target_bank": "$80",
+      "target_addr": "$F46D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D29C",
+      "target_bank": "$A5",
+      "target_addr": "$0685"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D2B7",
+      "target_bank": "$A5",
+      "target_addr": "$0685"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D304",
+      "target_bank": "$A5",
+      "target_addr": "$0685"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D332",
+      "target_bank": "$80",
+      "target_addr": "$E086"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D369",
+      "table_ptr": "$006C"
+    },
+    {
+      "type": "JMP_table",
+      "referrer": "$80:D370",
+      "table_ptr": "$8000",
+      "entries": [
+        "$8000 -> $FB18",
+        "$8002 -> $D878",
+        "$8004 -> $30C2",
+        "$8006 -> $AFA2",
+        "$8008 -> $9A01",
+        "$800A -> $30C2",
+        "$800C -> $A98B",
+        "$800E -> $0000",
+        "$8010 -> $008F",
+        "$8012 -> $0000",
+        "$8014 -> $7DA9",
+        "$8016 -> $A21F",
+        "$8018 -> $0001",
+        "$801A -> $C89B",
+        "$801C -> $0054",
+        "$801E -> $AB00",
+        "$8020 -> $30C2",
+        "$8022 -> $A98B",
+        "$8024 -> $0000",
+        "$8026 -> $008F"
+      ]
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D374",
+      "table_ptr": "$006C"
+    },
+    {
+      "type": "JMP_table",
+      "referrer": "$80:D37B",
+      "table_ptr": "$8A00",
+      "entries": [
+        "$8A00 -> $00A9",
+        "$8A02 -> $8F00",
+        "$8A04 -> $1700",
+        "$8A06 -> $A900",
+        "$8A08 -> $0039",
+        "$8A0A -> $01A2",
+        "$8A0C -> $9B17",
+        "$8A0E -> $54C8",
+        "$8A10 -> $0000",
+        "$8A12 -> $6BAB",
+        "$8A14 -> $30C2",
+        "$8A16 -> $A98B",
+        "$8A18 -> $0000",
+        "$8A1A -> $8C8F",
+        "$8A1C -> $7ED8",
+        "$8A1E -> $2FA9",
+        "$8A20 -> $A200",
+        "$8A22 -> $D88D",
+        "$8A24 -> $C89B",
+        "$8A26 -> $7E54"
+      ]
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D387",
+      "table_ptr": "$A96B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D3B4",
+      "target_bank": "$29",
+      "target_addr": "$6EA5"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D3DE",
+      "table_ptr": "$0030"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D3EF",
+      "table_ptr": "$006D"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D3FA",
+      "table_ptr": "$0030"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D3FF",
+      "table_ptr": "$006D"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D40A",
+      "table_ptr": "$0030"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D40F",
+      "table_ptr": "$006D"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D41B",
+      "table_ptr": "$0030"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D420",
+      "table_ptr": "$006D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D440",
+      "target_bank": "$80",
+      "target_addr": "$E8AD"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D46D",
+      "table_ptr": "$94B0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D47A",
+      "target_bank": "$80",
+      "target_addr": "$E9E7"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D482",
+      "target_bank": "$80",
+      "target_addr": "$E189"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D490",
+      "target_bank": "$64",
+      "target_addr": "$2864"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D498",
+      "target_bank": "$80",
+      "target_addr": "$D4A7"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D5D9",
+      "target_bank": "$80",
+      "target_addr": "$BF05"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D5F2",
+      "target_bank": "$80",
+      "target_addr": "$DCA9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D5F9",
+      "target_bank": "$A4",
+      "target_addr": "$A424"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D60F",
+      "target_bank": "$80",
+      "target_addr": "$D680"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D61E",
+      "target_bank": "$86",
+      "target_addr": "$D972"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D629",
+      "table_ptr": "$00C6"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D637",
+      "table_ptr": "$002A"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D65E",
+      "table_ptr": "$002A"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D681",
+      "table_ptr": "$0088"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D6C0",
+      "target_bank": "$80",
+      "target_addr": "$D6D9"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D761",
+      "table_ptr": "$0014"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D7F9",
+      "target_bank": "$85",
+      "target_addr": "$FADE"
+    },
+    {
+      "type": "JMP_table",
+      "referrer": "$80:D802",
+      "table_ptr": "$C904",
+      "entries": [
+        "$C904 -> $4E4E",
+        "$C906 -> $4345",
+        "$C908 -> $2054",
+        "$C90A -> $4843",
+        "$C90C -> $4345",
+        "$C90E -> $204B",
+        "$C910 -> $6556",
+        "$C912 -> $3172",
+        "$C914 -> $302E",
+        "$C916 -> $4530",
+        "$C918 -> $444E",
+        "$C91A -> $4F20",
+        "$C91C -> $2046",
+        "$C91E -> $554D",
+        "$C920 -> $544C",
+        "$C922 -> $3549",
+        "$C924 -> $4320",
+        "$C926 -> $4E4F",
+        "$C928 -> $454E",
+        "$C92A -> $5443"
+      ]
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D812",
+      "table_ptr": "$0027"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D829",
+      "table_ptr": "$002C"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D832",
+      "table_ptr": "$0027"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D845",
+      "table_ptr": "$000C"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D856",
+      "table_ptr": "$0023"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D867",
+      "table_ptr": "$0027"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D86F",
+      "table_ptr": "$002A"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D880",
+      "table_ptr": "$0023"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D893",
+      "table_ptr": "$0027"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D89D",
+      "table_ptr": "$002A"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D8F6",
+      "table_ptr": "$0027"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D911",
+      "table_ptr": "$0028"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D926",
+      "table_ptr": "$0023"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D941",
+      "table_ptr": "$0024"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:D9B8",
+      "target_bank": "$80",
+      "target_addr": "$E47F"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:D9FC",
+      "table_ptr": "$0060"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:DA18",
+      "target_bank": "$84",
+      "target_addr": "$8544"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DA30",
+      "table_ptr": "$005C"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DA46",
+      "table_ptr": "$0016"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DA51",
+      "table_ptr": "$0018"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DA5C",
+      "table_ptr": "$001A"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DA68",
+      "table_ptr": "$0012"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:DB2D",
+      "target_bank": "$A5",
+      "target_addr": "$0685"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:DB79",
+      "target_bank": "$00",
+      "target_addr": "$28BD"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DB7A",
+      "table_ptr": "$0028"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DB9F",
+      "table_ptr": "$0028"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DD34",
+      "table_ptr": "$0013"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DD4F",
+      "table_ptr": "$9629"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DD93",
+      "table_ptr": "$96AA"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DDC0",
+      "table_ptr": "$9632"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:DDC9",
+      "target_bank": "$64",
+      "target_addr": "$2464"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DDD6",
+      "table_ptr": "$9742"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DE05",
+      "table_ptr": "$9744"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:DE31",
+      "target_bank": "$80",
+      "target_addr": "$F46D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:DEB3",
+      "target_bank": "$80",
+      "target_addr": "$DEB9"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DEC6",
+      "table_ptr": "$9623"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:DF19",
+      "target_bank": "$80",
+      "target_addr": "$DEB9"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:DF82",
+      "table_ptr": "$00A3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E013",
+      "target_bank": "$80",
+      "target_addr": "$DCA9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E07C",
+      "target_bank": "$A5",
+      "target_addr": "$0685"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E180",
+      "target_bank": "$80",
+      "target_addr": "$E19B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E1C3",
+      "target_bank": "$80",
+      "target_addr": "$E1DF"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E1D1",
+      "target_bank": "$80",
+      "target_addr": "$E350"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E1D6",
+      "target_bank": "$80",
+      "target_addr": "$F431"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E1DA",
+      "target_bank": "$80",
+      "target_addr": "$E200"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E1DF",
+      "target_bank": "$80",
+      "target_addr": "$F46D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E1FC",
+      "target_bank": "$80",
+      "target_addr": "$F47F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E2E7",
+      "target_bank": "$80",
+      "target_addr": "$E19B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E325",
+      "target_bank": "$80",
+      "target_addr": "$E1F4"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E329",
+      "target_bank": "$80",
+      "target_addr": "$E34E"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:E33B",
+      "table_ptr": "$00C0"
+    },
+    {
+      "type": "JMP_table",
+      "referrer": "$80:E346",
+      "table_ptr": "$8522",
+      "entries": [
+        "$8522 -> $87A1",
+        "$8524 -> $2280",
+        "$8526 -> $D464",
+        "$8528 -> $2286",
+        "$852A -> $85F5",
+        "$852C -> $2080",
+        "$852E -> $85E8",
+        "$8530 -> $509C",
+        "$8532 -> $9C00",
+        "$8534 -> $19B6",
+        "$8536 -> $00A9",
+        "$8538 -> $A400",
+        "$853A -> $C036",
+        "$853C -> $0002",
+        "$853E -> $06D0",
+        "$8540 -> $B6EE",
+        "$8542 -> $A919",
+        "$8544 -> $0001",
+        "$8546 -> $CE5C",
+        "$8548 -> $8085"
+      ]
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E347",
+      "target_bank": "$80",
+      "target_addr": "$D985"
+    },
+    {
+      "type": "JMP_table",
+      "referrer": "$80:E34C",
+      "table_ptr": "$856B",
+      "entries": [
+        "$856B -> $4C30",
+        "$856D -> $85BC",
+        "$856F -> $04A9",
+        "$8571 -> $8D00",
+        "$8573 -> $0052",
+        "$8575 -> $7064",
+        "$8577 -> $BC4C",
+        "$8579 -> $A985",
+        "$857B -> $0003",
+        "$857D -> $3085",
+        "$857F -> $0622",
+        "$8581 -> $80AF",
+        "$8583 -> $A96B",
+        "$8585 -> $0002",
+        "$8587 -> $CE22",
+        "$8589 -> $8085",
+        "$858B -> $A56B",
+        "$858D -> $D034",
+        "$858F -> $2206",
+        "$8591 -> $E056"
+      ]
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E362",
+      "target_bank": "$80",
+      "target_addr": "$E408"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E375",
+      "target_bank": "$80",
+      "target_addr": "$E408"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:E3AF",
+      "table_ptr": "$006E"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:E3BE",
+      "table_ptr": "$007C"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:E40E",
+      "table_ptr": "$002A"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:E42B",
+      "table_ptr": "$00A4"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:E4A3",
+      "table_ptr": "$96B2"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E4BD",
+      "target_bank": "$80",
+      "target_addr": "$DD80"
+    },
+    {
+      "type": "JMP_table",
+      "referrer": "$80:E4F0",
+      "table_ptr": "$A80A",
+      "entries": [
+        "$A80A -> $02B0",
+        "$A80C -> $0CA5",
+        "$A80E -> $0E05",
+        "$A810 -> $AA60",
+        "$A812 -> $1722",
+        "$A814 -> $80A8",
+        "$A816 -> $B560",
+        "$A818 -> $F002",
+        "$A81A -> $D603",
+        "$A81C -> $6B02",
+        "$A81E -> $1022",
+        "$A820 -> $80A3",
+        "$A822 -> $06F6",
+        "$A824 -> $A938",
+        "$A826 -> $001F",
+        "$A828 -> $06F5",
+        "$A82A -> $0310",
+        "$A82C -> $D94C",
+        "$A82E -> $20A2",
+        "$A830 -> $A66D"
+      ]
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:E502",
+      "table_ptr": "$94A1"
+    },
+    {
+      "type": "JMP_table",
+      "referrer": "$80:E55F",
+      "table_ptr": "$AD6B",
+      "entries": [
+        "$AD6B -> $B9AA",
+        "$AD6D -> $0001",
+        "$AD6F -> $FF29",
+        "$AD71 -> $C800",
+        "$AD73 -> $5AC8",
+        "$AD75 -> $8BA8",
+        "$AD77 -> $00F4",
+        "$AD79 -> $AB7E",
+        "$AD7B -> $BDAB",
+        "$AD7D -> $2E00",
+        "$AD7F -> $4848",
+        "$AD81 -> $1F29",
+        "$AD83 -> $8500",
+        "$AD85 -> $680A",
+        "$AD87 -> $E029",
+        "$AD89 -> $8503",
+        "$AD8B -> $680C",
+        "$AD8D -> $0029",
+        "$AD8F -> $857C",
+        "$AD91 -> $BD0E"
+      ]
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E630",
+      "target_bank": "$80",
+      "target_addr": "$E654"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E634",
+      "target_bank": "$80",
+      "target_addr": "$F477"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E63B",
+      "target_bank": "$80",
+      "target_addr": "$E654"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E649",
+      "target_bank": "$80",
+      "target_addr": "$E189"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:E683",
+      "table_ptr": "$9952"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:E68A",
+      "table_ptr": "$995A"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:E6A3",
+      "table_ptr": "$9962"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E71F",
+      "target_bank": "$80",
+      "target_addr": "$F431"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E7E4",
+      "target_bank": "$9A",
+      "target_addr": "$C3B9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E7F7",
+      "target_bank": "$00",
+      "target_addr": "$88AE"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:E7FB",
+      "table_ptr": "$0013"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E86D",
+      "target_bank": "$80",
+      "target_addr": "$E8AD"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:E8E9",
+      "table_ptr": "$A5D7"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:E916",
+      "table_ptr": "$A5D9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:E9DE",
+      "target_bank": "$80",
+      "target_addr": "$EAB6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EA0A",
+      "target_bank": "$80",
+      "target_addr": "$EAB6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EA20",
+      "target_bank": "$80",
+      "target_addr": "$EAB6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EA3C",
+      "target_bank": "$80",
+      "target_addr": "$EAB6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EA57",
+      "target_bank": "$80",
+      "target_addr": "$EAB6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EA91",
+      "target_bank": "$80",
+      "target_addr": "$EAB6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EAA6",
+      "target_bank": "$80",
+      "target_addr": "$EAB6"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EAC1",
+      "table_ptr": "$95DB"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EAF3",
+      "target_bank": "$64",
+      "target_addr": "$2464"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EB10",
+      "target_bank": "$80",
+      "target_addr": "$EB47"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EB36",
+      "target_bank": "$80",
+      "target_addr": "$EB47"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EB60",
+      "table_ptr": "$0060"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EB72",
+      "table_ptr": "$0058"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EBDF",
+      "table_ptr": "$0012"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EBEA",
+      "table_ptr": "$0014"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EC05",
+      "target_bank": "$80",
+      "target_addr": "$8CFC"
+    },
+    {
+      "type": "JMP_table",
+      "referrer": "$80:EC6E",
+      "table_ptr": "$9556",
+      "entries": [
+        "$9556 -> $0004",
+        "$9558 -> $1E85",
+        "$955A -> $02B5",
+        "$955C -> $0E85",
+        "$955E -> $20E2",
+        "$9560 -> $7EA9",
+        "$9562 -> $AB48",
+        "$9564 -> $05B5",
+        "$9566 -> $0230",
+        "$9568 -> $7CA5",
+        "$956A -> $3029",
+        "$956C -> $0415",
+        "$956E -> $F029",
+        "$9570 -> $0F04",
+        "$9572 -> $100A",
+        "$9574 -> $4C03",
+        "$9576 -> $9A09",
+        "$9578 -> $084C",
+        "$957A -> $C299",
+        "$957C -> $A530"
+      ]
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EC8C",
+      "target_bank": "$80",
+      "target_addr": "$8E37"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EC9C",
+      "target_bank": "$80",
+      "target_addr": "$8E37"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:ECA8",
+      "target_bank": "$80",
+      "target_addr": "$ECB4"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:ECB4",
+      "target_bank": "$80",
+      "target_addr": "$ECF6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:ECD2",
+      "target_bank": "$80",
+      "target_addr": "$ECF6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:ED16",
+      "target_bank": "$80",
+      "target_addr": "$ED25"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:ED25",
+      "target_bank": "$80",
+      "target_addr": "$ED4B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:ED62",
+      "target_bank": "$80",
+      "target_addr": "$ED4B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:ED9D",
+      "target_bank": "$80",
+      "target_addr": "$8CFC"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EDDE",
+      "target_bank": "$80",
+      "target_addr": "$E19B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EDEA",
+      "target_bank": "$80",
+      "target_addr": "$E19B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EDF8",
+      "target_bank": "$80",
+      "target_addr": "$D953"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EE25",
+      "target_bank": "$80",
+      "target_addr": "$F46D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EE2E",
+      "target_bank": "$80",
+      "target_addr": "$F431"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EE40",
+      "table_ptr": "$94CB"
+    },
+    {
+      "type": "JMP_table",
+      "referrer": "$80:EE4B",
+      "table_ptr": "$A804",
+      "entries": [
+        "$A804 -> $2904",
+        "$A806 -> $7C00",
+        "$A808 -> $0CC5",
+        "$A80A -> $02B0",
+        "$A80C -> $0CA5",
+        "$A80E -> $0E05",
+        "$A810 -> $AA60",
+        "$A812 -> $1722",
+        "$A814 -> $80A8",
+        "$A816 -> $B560",
+        "$A818 -> $F002",
+        "$A81A -> $D603",
+        "$A81C -> $6B02",
+        "$A81E -> $1022",
+        "$A820 -> $80A3",
+        "$A822 -> $06F6",
+        "$A824 -> $A938",
+        "$A826 -> $001F",
+        "$A828 -> $06F5",
+        "$A82A -> $0310"
+      ]
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EE57",
+      "target_bank": "$80",
+      "target_addr": "$8B4C"
+    },
+    {
+      "type": "JMP_table",
+      "referrer": "$80:EE90",
+      "table_ptr": "$C504",
+      "entries": [
+        "$C504 -> $A010",
+        "$C506 -> $0003",
+        "$C508 -> $00B5",
+        "$C50A -> $04F0",
+        "$C50C -> $1E95",
+        "$C50E -> $0294",
+        "$C510 -> $DA6B",
+        "$C512 -> $00B9",
+        "$C514 -> $5A00",
+        "$C516 -> $22A8",
+        "$C518 -> $8AA3",
+        "$C51A -> $7A80",
+        "$C51C -> $C8C8",
+        "$C51E -> $00BE",
+        "$C520 -> $E000",
+        "$C522 -> $FFFF",
+        "$C524 -> $03D0",
+        "$C526 -> $394C",
+        "$C528 -> $86C5",
+        "$C52A -> $841E"
+      ]
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EEA8",
+      "target_bank": "$80",
+      "target_addr": "$E8AD"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EEB6",
+      "target_bank": "$80",
+      "target_addr": "$E8AD"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EED3",
+      "table_ptr": "$0068"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EED8",
+      "table_ptr": "$006C"
+    },
+    {
+      "type": "JMP_table",
+      "referrer": "$80:EED9",
+      "table_ptr": "$8900",
+      "entries": [
+        "$8900 -> $9B04",
+        "$8902 -> $54C8",
+        "$8904 -> $8181",
+        "$8906 -> $C2AB",
+        "$8908 -> $8B30",
+        "$890A -> $00A9",
+        "$890C -> $8F00",
+        "$890E -> $0D00",
+        "$8910 -> $A981",
+        "$8912 -> $009D",
+        "$8914 -> $01A2",
+        "$8916 -> $9B0D",
+        "$8918 -> $54C8",
+        "$891A -> $8181",
+        "$891C -> $C2AB",
+        "$891E -> $8B30",
+        "$8920 -> $00A9",
+        "$8922 -> $8F00",
+        "$8924 -> $0E00",
+        "$8926 -> $A981"
+      ]
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EF08",
+      "target_bank": "$80",
+      "target_addr": "$E8AD"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EF4F",
+      "table_ptr": "$006E"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EF62",
+      "table_ptr": "$0060"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EF6A",
+      "table_ptr": "$0030"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EF83",
+      "table_ptr": "$0030"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:EFB0",
+      "target_bank": "$80",
+      "target_addr": "$F181"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EFBA",
+      "table_ptr": "$0068"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EFBF",
+      "table_ptr": "$0060"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EFCC",
+      "table_ptr": "$006E"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:EFF1",
+      "table_ptr": "$006E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F06F",
+      "target_bank": "$86",
+      "target_addr": "$D8F1"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:F07D",
+      "table_ptr": "$0068"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F085",
+      "target_bank": "$83",
+      "target_addr": "$D1D6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F0AE",
+      "target_bank": "$83",
+      "target_addr": "$D1D6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F0B2",
+      "target_bank": "$83",
+      "target_addr": "$D1A0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F0BE",
+      "target_bank": "$83",
+      "target_addr": "$D14D"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F0C3",
+      "target_bank": "$46",
+      "target_addr": "$4A46"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F0CC",
+      "target_bank": "$83",
+      "target_addr": "$D153"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F0D7",
+      "target_bank": "$80",
+      "target_addr": "$D496"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F0EB",
+      "target_bank": "$80",
+      "target_addr": "$D496"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:F0F8",
+      "table_ptr": "$009A"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:F0FC",
+      "table_ptr": "$0088"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:F109",
+      "table_ptr": "$00D0"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F14C",
+      "target_bank": "$86",
+      "target_addr": "$DDCB"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F154",
+      "target_bank": "$80",
+      "target_addr": "$D5D3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F15B",
+      "target_bank": "$80",
+      "target_addr": "$D5D3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F162",
+      "target_bank": "$80",
+      "target_addr": "$D5D3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F18F",
+      "target_bank": "$80",
+      "target_addr": "$E8AD"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F1A4",
+      "target_bank": "$80",
+      "target_addr": "$E8AD"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F1F8",
+      "target_bank": "$80",
+      "target_addr": "$E8AD"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F208",
+      "target_bank": "$83",
+      "target_addr": "$CA92"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F211",
+      "target_bank": "$80",
+      "target_addr": "$E8AD"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:F229",
+      "table_ptr": "$000E"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:F236",
+      "table_ptr": "$000E"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F2CF",
+      "target_bank": "$80",
+      "target_addr": "$E19B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F2E1",
+      "target_bank": "$80",
+      "target_addr": "$F47F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F2E7",
+      "target_bank": "$80",
+      "target_addr": "$E200"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F2F0",
+      "target_bank": "$83",
+      "target_addr": "$EDC2"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F2FC",
+      "target_bank": "$80",
+      "target_addr": "$F431"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F307",
+      "target_bank": "$80",
+      "target_addr": "$D1C3"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F3DB",
+      "target_bank": "$18",
+      "target_addr": "$3AE6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F419",
+      "target_bank": "$80",
+      "target_addr": "$E19B"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F42B",
+      "target_bank": "$80",
+      "target_addr": "$EA70"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:F4D7",
+      "table_ptr": "$9B3F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F572",
+      "target_bank": "$86",
+      "target_addr": "$DDC6"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F576",
+      "target_bank": "$86",
+      "target_addr": "$D4B9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F57B",
+      "target_bank": "$86",
+      "target_addr": "$DDCB"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F57F",
+      "target_bank": "$86",
+      "target_addr": "$D4B9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F7E8",
+      "target_bank": "$FF",
+      "target_addr": "$FEC9"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F7FF",
+      "target_bank": "$80",
+      "target_addr": "$A34A"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:F86A",
+      "target_bank": "$00",
+      "target_addr": "$2340"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:FAE8",
+      "target_bank": "$00",
+      "target_addr": "$2400"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:FB0D",
+      "target_bank": "$FB",
+      "target_addr": "$2BFB"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:FB15",
+      "target_bank": "$FB",
+      "target_addr": "$3DFB"
+    },
+    {
+      "type": "JMP_indexed_table",
+      "referrer": "$80:FC25",
+      "table_ptr": "$86EB"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:FCDD",
+      "target_bank": "$F2",
+      "target_addr": "$287F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:FCE3",
+      "target_bank": "$F2",
+      "target_addr": "$607F"
+    },
+    {
+      "type": "JML_indirect",
+      "referrer": "$80:FCE9",
+      "target_bank": "$F2",
+      "target_addr": "$9C7F"
+    }
+  ],
+  "dispatcher_analysis": [
+    {
+      "addr": "$80:8463",
+      "opcode": "$6C",
+      "kind": "dispatch_jmp",
+      "info": "JMP ($8084) -> $80BE (dispatch table)"
+    },
+    {
+      "addr": "$80:8469",
+      "opcode": "$6C",
+      "kind": "dispatch_jmp",
+      "info": "JMP ($0000) -> $0000 (dispatch table)"
+    },
+    {
+      "addr": "$80:8484",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$8A2B] -> $80:$8A2B"
+    },
+    {
+      "addr": "$80:8489",
+      "opcode": "$60",
+      "kind": "return",
+      "info": "RTS"
+    },
+    {
+      "addr": "$80:848C",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$8738] -> $80:$8738"
+    },
+    {
+      "addr": "$80:8492",
+      "opcode": "$6B",
+      "kind": "return",
+      "info": "RTL"
+    },
+    {
+      "addr": "$80:8493",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$A0A8] -> $80:$A0A8"
+    },
+    {
+      "addr": "$80:84A7",
+      "opcode": "$6B",
+      "kind": "return",
+      "info": "RTL"
+    },
+    {
+      "addr": "$80:84AE",
+      "opcode": "$4C",
+      "kind": "jmp",
+      "info": "JMP $8543"
+    },
+    {
+      "addr": "$80:84B5",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$F4FA] -> $80:$F4FA"
+    },
+    {
+      "addr": "$80:84C2",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$F50D] -> $80:$F50D"
+    },
+    {
+      "addr": "$80:84CF",
+      "opcode": "$6B",
+      "kind": "return",
+      "info": "RTL"
+    },
+    {
+      "addr": "$80:84D0",
+      "opcode": "$20",
+      "kind": "jsr",
+      "info": "JSR $85E8"
+    },
+    {
+      "addr": "$80:84D3",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$D176] -> $8B:$D176"
+    },
+    {
+      "addr": "$80:84D7",
+      "opcode": "$6B",
+      "kind": "return",
+      "info": "RTL"
+    },
+    {
+      "addr": "$80:84D8",
+      "opcode": "$6B",
+      "kind": "return",
+      "info": "RTL"
+    },
+    {
+      "addr": "$80:84DF",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$B3D3] -> $A4:$B3D3"
+    },
+    {
+      "addr": "$80:84E3",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$B3DA] -> $80:$B3DA"
+    },
+    {
+      "addr": "$80:84E7",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$9F13] -> $80:$9F13"
+    },
+    {
+      "addr": "$80:84F3",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$B3E3] -> $A4:$B3E3"
+    },
+    {
+      "addr": "$80:84F7",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$B00F] -> $80:$B00F"
+    },
+    {
+      "addr": "$80:84FB",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$DD25] -> $86:$DD25"
+    },
+    {
+      "addr": "$80:84FF",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$D222] -> $86:$D222"
+    },
+    {
+      "addr": "$80:8506",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$B2F8] -> $80:$B2F8"
+    },
+    {
+      "addr": "$80:850A",
+      "opcode": "$6B",
+      "kind": "return",
+      "info": "RTL"
+    },
+    {
+      "addr": "$80:8510",
+      "opcode": "$22",
+      "kind": "jml_indirect",
+      "info": "JML [$AF02] -> $80:$AF02"
+    }
+  ]
+}

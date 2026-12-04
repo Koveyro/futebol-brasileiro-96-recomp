@@ -1,0 +1,22 @@
+# ROMs, BIOS, and extracted proprietary game assets (NEVER COMMIT)
+*.smc
+*.sfc
+*.fig
+*.swc
+*.bs
+work/
+assets_extracted/
+
+# Build, Python cache, test artifacts & local portable toolchains
+__pycache__/
+*.pyc
+build/
+dist/
+test_appdata_isolated/
+tools/toolchain/
+third_party/SDL3*
+third_party/LakeSnes-main.zip
+*.snap
+*.bmp
+*.png
+*.log
